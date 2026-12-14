@@ -1,4 +1,6 @@
-# Institutional notes and limits
+# Assumptions and objections
+
+These analytical notes are separate from the five proposals.
 
 [English overview](README.md) · [中文](PATCHES.md)
 
@@ -12,13 +14,19 @@
 
 ## Inheritance and advantage
 
+**Ending a legal entitlement and erasing a concept are distinct aims.** Even without legal heirs, a person might want someone specific to carry on their legacy. There is no agreed test for when that idea has disappeared.
+
 **Track wealth, networks and reputation separately.** Even without estates, gatekeepers may favor the children of friends. Access to scarce opportunities across family backgrounds is one measure of intergenerational equality.
 
 ## Education and reassignment
 
+Predicting a suitable occupation from genetic testing at birth is a speculative premise.
+
 **Training alone cannot validate a prediction.** A child taught only mathematics has little chance to reveal musical talent. Broad opportunities to explore might expose mistaken assignments. Independent appeals after repeated denials remain an open question.
 
 ## Rule of law and the AI council
+
+**Full AI control includes final review.** If a person contests the judgment of the entire system, can internal review offer an effective remedy?
 
 **Several systems can share one error.** Identical historical records could lead every system to reject a reasonable transfer. A stateless model still needs to explain how rulemaking, enforcement, appeals and correction are distributed.
 

@@ -1,37 +1,55 @@
 [简体中文](README.zh.md)
 
-![Sexual needs → reproduction → inheritance, supported by education and the rule of law](map.en.svg)
+![Sexual resources, reproduction and inheritance, with genetic testing and full AI control of law](map.en.svg)
 
 # A Vision of Society to Answer All Your Questions About Inequality
 
-**The aim is to prevent differences in ability, family background and desire from becoming lasting power over others.** In this thought experiment, the three steps describe a proposed sequence of reforms. Each needs its own justification.
+**What would happen to the drive to accumulate wealth and dominate others if sexual satisfaction required no partner, reproduction required no family, and the very idea of an heir had disappeared?**
 
-## 01 · Sexual needs
+This thought experiment proposes five institutions. The first three sever the links between sex, reproduction and inheritance. Education determines how society develops and assigns talent. The legal system determines who holds the power to make and enforce rules.
 
-**Make immersive virtual experiences widely available.** The idea is to give people ways to satisfy sexual desires without demanding another person’s participation. The term “sexual resources” refers here to experiences and technology. Nobody owes anyone intimacy.
+## 01 · Sexual resources
 
-This could reduce some forms of coercion driven by competition. Where the goal is control over a real person, a virtual experience may offer little substitute.
+**Make virtual sexual resources so abundant that men and women cease to depend on each other for sexual satisfaction.**
+
+Sexual desire remains. The premise is that immersive virtual experiences can satisfy it completely. Love, admiration and romantic imagination can still arise between people.
+
+The target is the incentive to compete. If sexual satisfaction no longer depends on wealth, status or power over another person, how much incentive remains to seek those advantages for sexual access?
 
 ## 02 · Reproduction
 
-**Separate the ability to have children from the obligation to carry and raise them.** The proposal imagines technology that shifts the physical burden of gestation away from individuals, alongside collective responsibility for care and equal access to childhood resources.
+**Make the submission of reproductive cells compulsory. Transfer reproduction and child-rearing to society.**
 
-It also proposes **compulsory provision of reproductive cells**. This raises a direct conflict with bodily autonomy. The case for shared care alone leaves the necessity of that obligation unproven.
+Even if individuals can satisfy their sexual needs independently, reproduction still links the sexes and places the physical burden of pregnancy on women.
+
+Under this proposal, citizens have a duty to submit reproductive cells. Future technology makes gestation outside the human body possible. Society assumes collective responsibility for reproduction and care. Sexual satisfaction, population renewal and raising children can then proceed independently.
 
 ## 03 · Inheritance
 
-**End private inheritance to limit the transmission of wealth and power by birth.** One hypothesis is that a desire to live on through descendants can drive accumulation far beyond personal needs. Shared care changes who provides for a child. Inheritance rules change what advantages a family can pass on.
+**Eliminate the very concept of inheritance worldwide.**
 
-Money is only one route. Networks, reputation and preferential access can reproduce privilege even after an estate disappears.
+Imagine owning the entire universe and wanting each descendant to own a universe too. For someone seeking immortality through an heir, even the universe might seem scarce.
 
-## Two supporting institutions
+Abolishing the transfer of estates is only one step. The ultimate aim is for the very idea of choosing an heir to receive everything one has accumulated to disappear. Wealth, status and power would cease to serve as vehicles for perpetuating oneself or a family line.
 
-**Education and work.** Assign an initial occupation at birth, then use ongoing observation to tailor training. Create roles around combinations of talents. Workers may apply for reassignment, subject to system review. Reliable prediction from birth remains a speculative premise.
+## 04 · Education
 
-**Rule of law.** In a society without a conventional state, a council of AI systems would administer rules and review one another’s decisions. Whoever controls data, computing power or appeals could become a new ruling group.
+**Begin with genetic testing at birth and continue with behavioral assessments throughout development.**
 
-## The measure of progress is time
+Genetic testing determines an initial occupational assignment. Ongoing observation informs specialized education based on talents and interests. Society can create a new occupation around a combination of talents. Individuals may request a transfer, subject to reassessment by the allocation system.
 
-**Four hours of required work a day, then one as productivity improves.** These are scenarios. The actual obligation depends on the work society still needs. A person might maintain the water supply for an hour each morning and spend the afternoon painting, with no need to earn a living from art.
+The aim is for each person to contribute in an area suited to their abilities, with less anxiety about their worth arising from repeated failure under a single standard.
 
-[Institutional notes and limits](PATCHES.en.md) · [CC BY 4.0](LICENSE.md)
+## 05 · Rule of law
+
+**Place the entire legal system under AI control.**
+
+In a classless society without conventional government, AI holds all legal authority, from legislation and interpretation to adjudication, enforcement and review. Multiple AI systems may form a council and review one another’s decisions. Final authority remains within the AI system.
+
+The premise is that AI lacks human sexual needs, a desire for private wealth and the ambition to perpetuate a family line. It would therefore lack those incentives to use the law for personal or dynastic gain.
+
+## Social duty and personal aspirations
+
+**Reduce compulsory work from four hours a day to one as productivity rises.** Someone might maintain the water supply for an hour each morning and spend a lifetime painting without selling a single canvas. Occupational assignment determines how people fulfill their social duty. They decide what to do with the rest of their time.
+
+[Separate notes on assumptions and objections](PATCHES.en.md) · [CC BY 4.0](LICENSE.md)
