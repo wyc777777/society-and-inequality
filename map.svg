@@ -1,72 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1210" width="1080" height="1210" lang="zh">
-<title>从创造世界到推演和谐社会</title>
-<rect width="1080" height="1210" fill="#f6f3eb"/>
-<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#163d41"><text x="40" y="57" fill="#163d41" font-size="36" font-weight="700">一个解答你所有对不平等疑问的社会构思</text>
-<text x="850" y="54" fill="#163d41" font-size="22" font-weight="400">构想图   /   0.1</text>
-<text x="40" y="103" fill="#163d41" font-size="26" font-weight="400">童年想创造一个奇幻世界。现在，我想试着改写现实世界的规则。</text>
-<rect x="40" y="138" width="1000" height="112" rx="16" fill="#163d41"/>
-<text x="66" y="181" fill="#fff" font-size="29" font-weight="700">起点   /   当受压迫的人获得权力，如何避免压迫再次出现？</text>
-<text x="66" y="223" fill="#c3e5db" font-size="22" font-weight="400">三条路径同时展开。连线表示设想中的作用，效果仍需检验。</text>
-<path d="M540 250V300 M200 300V275H880V300 M200 670V694H880V670 M540 670V718 M540 852V884" stroke="#42756b" stroke-width="3" fill="none"/><rect x="40" y="300" width="320" height="370" rx="16" fill="#dceae3"/>
-<text x="58" y="349" fill="#163d41" font-size="26" font-weight="700">01   改变起点</text>
-<text x="58" y="406" fill="#163d41" font-size="22" font-weight="400">生育与抚养社会化</text>
-<text x="58" y="447" fill="#163d41" font-size="22" font-weight="400">提交生殖细胞为义务</text>
-<text x="58" y="488" fill="#163d41" font-size="22" font-weight="400">取消私人继承</text>
-<text x="58" y="556" fill="#163d41" font-size="22" font-weight="700">减少家庭优势的传递</text>
-<text x="58" y="632" fill="#923e24" font-size="22" font-weight="400">谁能决定生育？</text>
-<rect x="380" y="300" width="320" height="370" rx="16" fill="#dceae3"/>
-<text x="398" y="349" fill="#163d41" font-size="26" font-weight="700">02   改变分工</text>
-<text x="398" y="406" fill="#163d41" font-size="22" font-weight="400">出生分配与专属教育</text>
-<text x="398" y="447" fill="#163d41" font-size="22" font-weight="400">为多种天赋设计职业</text>
-<text x="398" y="488" fill="#163d41" font-size="22" font-weight="400">换岗申请由系统复评</text>
-<text x="398" y="556" fill="#163d41" font-size="22" font-weight="700">缩短必要劳动时间</text>
-<text x="398" y="632" fill="#923e24" font-size="22" font-weight="400">谁能纠正误判？</text>
-<rect x="720" y="300" width="320" height="370" rx="16" fill="#dceae3"/>
-<text x="738" y="349" fill="#163d41" font-size="26" font-weight="700">03   改变欲望条件</text>
-<text x="738" y="406" fill="#163d41" font-size="22" font-weight="400">用虚拟体验满足需求</text>
-<text x="738" y="447" fill="#163d41" font-size="22" font-weight="400">用成长支持减少挫败</text>
-<text x="738" y="488" fill="#163d41" font-size="22" font-weight="400">保障个人探索时间</text>
-<text x="738" y="556" fill="#163d41" font-size="22" font-weight="700">减少靠支配获得满足</text>
-<text x="738" y="632" fill="#923e24" font-size="22" font-weight="400">支配本身若是目的？</text>
-<rect x="40" y="718" width="1000" height="134" rx="16" fill="#f4dfc9"/>
-<text x="65" y="764" fill="#163d41" font-size="27" font-weight="700">治理补丁   /   多个 AI 组成议会，参与规则执行与相互复核</text>
-<text x="65" y="814" fill="#923e24" font-size="24" font-weight="400">如果它们共享同一个错误，人向谁申诉？谁有权修改规则？</text>
-<rect x="40" y="884" width="1000" height="283" rx="16" fill="#163d41"/>
-<text x="66" y="932" fill="#fff" font-size="30" font-weight="700">目标   /   让必要劳动逐渐退到生活的边缘</text>
-<text x="66" y="995" fill="#fff" font-size="24" font-weight="400">4 小时</text>
-<rect x="185" y="970" width="44" height="30" rx="16" fill="#ffb27c"/>
-<rect x="236" y="970" width="44" height="30" rx="16" fill="#ffb27c"/>
-<rect x="287" y="970" width="44" height="30" rx="16" fill="#ffb27c"/>
-<rect x="338" y="970" width="44" height="30" rx="16" fill="#ffb27c"/>
-<rect x="389" y="970" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="440" y="970" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="491" y="970" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="542" y="970" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="593" y="970" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="644" y="970" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="695" y="970" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="746" y="970" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="797" y="970" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="848" y="970" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="899" y="970" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="950" y="970" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<text x="66" y="1055" fill="#fff" font-size="24" font-weight="400">1 小时</text>
-<rect x="185" y="1030" width="44" height="30" rx="16" fill="#ffb27c"/>
-<rect x="236" y="1030" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="287" y="1030" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="338" y="1030" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="389" y="1030" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="440" y="1030" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="491" y="1030" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="542" y="1030" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="593" y="1030" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="644" y="1030" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="695" y="1030" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="746" y="1030" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="797" y="1030" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="848" y="1030" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="899" y="1030" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="950" y="1030" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<text x="66" y="1110" fill="#fff" font-size="22" font-weight="400">每格代表清醒时的一小时。橙色是社会义务，绿色是其余时间。</text>
-<text x="66" y="1144" fill="#fff" font-size="22" font-weight="400">工时只是情景假设。余下的时间里，每个人都可以追求自己的理想。</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 720" width="1080" height="720"><title>三步主线与两项配套制度</title><rect width="1080" height="720" fill="#f7f4eb"/><g font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle"><text x="540" y="65" font-size="42" font-weight="700" fill="#163d41">平等的三步构思</text>
+<rect x="28" y="106" width="308" height="254" rx="18" fill="#123e40"/><text x="182" y="149" font-size="24" font-weight="700" fill="#f5bb84">01</text>
+<text x="182" y="206" font-size="43" font-weight="700" fill="white">性资源</text>
+<text x="182" y="274" font-size="28" font-weight="400" fill="#e1f5eb">虚拟体验满足需求</text>
+<text x="182" y="320" font-size="28" font-weight="400" fill="#e1f5eb">减少强迫与争夺</text>
+<path d="M343 232h32m-13-12 13 12-13 12" fill="none" stroke="#a94824" stroke-width="5"/><rect x="386" y="106" width="308" height="254" rx="18" fill="#123e40"/><text x="540" y="149" font-size="24" font-weight="700" fill="#f5bb84">02</text>
+<text x="540" y="206" font-size="43" font-weight="700" fill="white">生育</text>
+<text x="540" y="274" font-size="28" font-weight="400" fill="#e1f5eb">生育与抚养社会化</text>
+<text x="540" y="320" font-size="28" font-weight="400" fill="#e1f5eb">分担生育负担</text>
+<path d="M701 232h32m-13-12 13 12-13 12" fill="none" stroke="#a94824" stroke-width="5"/><rect x="744" y="106" width="308" height="254" rx="18" fill="#123e40"/><text x="898" y="149" font-size="24" font-weight="700" fill="#f5bb84">03</text>
+<text x="898" y="206" font-size="43" font-weight="700" fill="white">继承</text>
+<text x="898" y="274" font-size="28" font-weight="400" fill="#e1f5eb">取消私人继承</text>
+<text x="898" y="320" font-size="28" font-weight="400" fill="#e1f5eb">阻断优势代际传递</text>
+<text x="540" y="424" font-size="31" font-weight="700" fill="#163d41">配套制度</text>
+<rect x="28" y="455" width="504" height="134" rx="18" fill="#dae9de"/><text x="280" y="509" font-size="34" font-weight="700" fill="#163d41">教育</text>
+<text x="280" y="558" font-size="26" font-weight="400" fill="#163d41">因材设岗 · 专属培养 · 换岗复评</text>
+<rect x="548" y="455" width="504" height="134" rx="18" fill="#dae9de"/><text x="800" y="509" font-size="34" font-weight="700" fill="#163d41">法治</text>
+<text x="800" y="558" font-size="26" font-weight="400" fill="#163d41">多 AI 议会 · 规则执行 · 相互复核</text>
+<rect x="28" y="617" width="1024" height="77" rx="18" fill="#f6dec5"/><text x="540" y="666" font-size="32" font-weight="700" fill="#763b23">目标　缩短必要劳动时间，让每个人自由发展</text>
 </g></svg>

@@ -1,37 +1,37 @@
-# 一个解答你所有对不平等疑问的社会构思
+[简体中文](README.zh.md)
 
-[English edition](README.en.md) · [制度补丁与反例](PATCHES.md) · [参与讨论](CONTRIBUTING.md)
+![Sexual needs → reproduction → inheritance, supported by education and the rule of law](map.en.svg)
 
-**如果每天只需要工作一小时，职业还会定义你吗？**
+# A Vision of Society to Answer All Your Questions About Inequality
 
-我小时候就认定，一定要创造一个属于自己的世界。最初我想的是玄幻和奇幻。后来我成了游戏策划，开始觉得现实世界的规则更值得推演。
+**The aim is to prevent differences in ability, family background and desire from becoming lasting power over others.** In this thought experiment, the three steps describe a proposed sequence of reforms. Each needs its own justification.
 
-假设一个人每天早上维护一小时供水系统，下午写小说，晚上和朋友研究天文学。我们会因为那一小时叫他水务工人吗？如果他写了一辈子也没有读者，他的一生就少了什么吗？
+## 01 · Sexual needs
 
-我想创造一个地方，让每个人都能发挥天赋，也能把大把时间花在自己喜欢却做得很差的事情上。
+**Make immersive virtual experiences widely available.** The idea is to give people ways to satisfy sexual desires without demanding another person’s participation. The term “sexual resources” refers here to experiences and technology. Nobody owes anyone intimacy.
 
-![从压迫的循环，经生育、劳动和欲望三条路径，到公共治理与个人时间](map.svg)
+This could reduce some forms of coercion driven by competition. Where the goal is control over a real person, a virtual experience may offer little substitute.
 
-## 我是怎么走到这里的
+## 02 · Reproduction
 
-**从反抗到追问。** 面对压迫，人们能够联合起来反抗。让我一直想不通的是，曾经受压迫的人掌握权力以后，什么条件能阻止他们重复同样的行为？我最早把这个问题放在如何实现共产主义的讨论里。现在我想把每一项制度拆开，看看它单独能解决多少问题。
+**Separate the ability to have children from the obligation to carry and raise them.** The proposal imagines technology that shifts the physical burden of gestation away from individuals, alongside collective responsibility for care and equal access to childhood resources.
 
-**从死亡想到继承。** 我猜，有人会把对永生的愿望寄托在后代身上。哪怕拥有整个宇宙，只要还希望每个后代也能拥有整个宇宙，积累就没有终点。由此我提出取消私人继承，让生育、抚养和教育由社会共同承担。我把提交生殖细胞列为一项义务。这个主张直接涉及身体自主，取消财产继承为什么需要这一步，是我必须回答的问题。
+It also proposes **compulsory provision of reproductive cells**. This raises a direct conflict with bodily autonomy. The case for shared care alone leaves the necessity of that obligation unproven.
 
-**从满足欲望想到欲望如何形成。** 我曾把性需求的竞争看得很重，设想用高度拟真的虚拟体验减少对真实他人的强迫。后来我意识到，渴望控制他人、追求长生和争夺声望都可能独立存在。于是我加上成长环境这一环，追问减少羞辱和长期挫败，能否减少一部分通过支配获得价值感的行为。这里所说的可供给对象是体验。任何人都有拒绝亲密关系的权利。
+## 03 · Inheritance
 
-**从分配职业到创造职业。** 设想未来可以结合基因信息和持续的行为观察，在出生时分配初始职业方向，提供专属教育。一个孩子数学和绘画都好，社会就可以试着为他设计一份把高维几何画出来的工作。他想换岗时可以申请，由分配系统重新评估。这里假定的预测能力仍属科幻。即使预测准确，谁有权决定如何使用这份天赋，仍有争议。
+**End private inheritance to limit the transmission of wealth and power by birth.** One hypothesis is that a desire to live on through descendants can drive accumulation far beyond personal needs. Shared care changes who provides for a child. Inheritance rules change what advantages a family can pass on.
 
-**从四小时到一小时。** 成年人承担维持社会运转的劳动，生产力提高后，义务工时随之下降。四小时和一小时是两个设想值。劳动也可能具有锻炼、协作和教育价值。如果机器已能完成一切必要工作，为了这些价值还能要求每个人劳动吗？
+Money is only one route. Networks, reputation and preferential access can reproduce privilege even after an estate disappears.
 
-**从无阶级社会到谁来管规则。** 我想象在没有传统国家的情况下，多个 AI 组成议会，参与法律管理并相互复核。只要有人独占算力、数据或修改规则的权限，新的权力集中就可能出现。这里还有一道矛盾，强制分配与无政府的理想能否同时成立？
+## Two supporting institutions
 
-## 这个项目怎样向前走
+**Education and work.** Assign an initial occupation at birth, then use ongoing observation to tailor training. Create roles around combinations of talents. Workers may apply for reassignment, subject to system review. Reliable prediction from birth remains a speculative premise.
 
-这是一个开放的思想实验。图中的连线代表假设。首版整理了构想与检验方法，尚无可运行的模拟器。文字由作者提出，借助 AI 整理与翻译。
+**Rule of law.** In a society without a conventional state, a council of AI systems would administer rules and review one another’s decisions. Whoever controls data, computing power or appeals could become a new ruling group.
 
-我想先试一个小实验。让两座条件相同的城市分别实行系统复评换岗和允许自主换岗的制度。记录空岗时长、个人满意度、少数人反复被拒的次数。假如结果显示更自由的制度也能完成必要劳动，我们还有什么理由保留强制分配？
+## The measure of progress is time
 
-欢迎从[补丁表](PATCHES.md)选一条，用一个具体的人、一天的生活或一项反例来挑战它。也可以[直接提出问题](../../issues)。
+**Four hours of required work a day, then one as productivity improves.** These are scenarios. The actual obligation depends on the work society still needs. A person might maintain the water supply for an hour each morning and spend the afternoon painting, with no need to earn a living from art.
 
-[CC BY 4.0](LICENSE.md) · 允许转载、翻译、改写及商业使用，请署名并注明改动。
+[Institutional notes and limits](PATCHES.en.md) · [CC BY 4.0](LICENSE.md)

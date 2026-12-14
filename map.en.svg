@@ -1,72 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1210" width="1080" height="1210" lang="en">
-<title>A Society Reimagined</title>
-<rect width="1080" height="1210" fill="#f6f3eb"/>
-<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#163d41"><text x="40" y="57" fill="#163d41" font-size="39" font-weight="700">A Society Reimagined</text>
-<text x="850" y="54" fill="#163d41" font-size="20" font-weight="400">Map   /   0.1</text>
-<text x="40" y="103" fill="#163d41" font-size="26" font-weight="400">As a child I imagined a fantasy world. Now I want to rewrite the rules of ours.</text>
-<rect x="40" y="138" width="1000" height="112" rx="16" fill="#163d41"/>
-<text x="66" y="181" fill="#fff" font-size="29" font-weight="700">When the oppressed gain power, what breaks the cycle?</text>
-<text x="66" y="223" fill="#c3e5db" font-size="20" font-weight="400">These three paths are hypotheses. Their effects remain open to challenge.</text>
-<path d="M540 250V300 M200 300V275H880V300 M200 670V694H880V670 M540 670V718 M540 852V884" stroke="#42756b" stroke-width="3" fill="none"/><rect x="40" y="300" width="320" height="370" rx="16" fill="#dceae3"/>
-<text x="58" y="349" fill="#163d41" font-size="26" font-weight="700">01   Starting points</text>
-<text x="58" y="406" fill="#163d41" font-size="20" font-weight="400">Collective care and birth</text>
-<text x="58" y="447" fill="#163d41" font-size="20" font-weight="400">Mandatory gamete provision</text>
-<text x="58" y="488" fill="#163d41" font-size="20" font-weight="400">End private inheritance</text>
-<text x="58" y="556" fill="#163d41" font-size="20" font-weight="700">Limit inherited advantage</text>
-<text x="58" y="632" fill="#923e24" font-size="20" font-weight="400">Who decides on birth?</text>
-<rect x="380" y="300" width="320" height="370" rx="16" fill="#dceae3"/>
-<text x="398" y="349" fill="#163d41" font-size="26" font-weight="700">02   Work</text>
-<text x="398" y="406" fill="#163d41" font-size="20" font-weight="400">Assign and train from birth</text>
-<text x="398" y="447" fill="#163d41" font-size="20" font-weight="400">Design jobs around talents</text>
-<text x="398" y="488" fill="#163d41" font-size="20" font-weight="400">Review transfer requests</text>
-<text x="398" y="556" fill="#163d41" font-size="20" font-weight="700">Reduce required hours</text>
-<text x="398" y="632" fill="#923e24" font-size="20" font-weight="400">Who corrects mistakes?</text>
-<rect x="720" y="300" width="320" height="370" rx="16" fill="#dceae3"/>
-<text x="738" y="349" fill="#163d41" font-size="26" font-weight="700">03   Desires</text>
-<text x="738" y="406" fill="#163d41" font-size="20" font-weight="400">Offer virtual experiences</text>
-<text x="738" y="447" fill="#163d41" font-size="20" font-weight="400">Reduce early humiliation</text>
-<text x="738" y="488" fill="#163d41" font-size="20" font-weight="400">Protect time to explore</text>
-<text x="738" y="556" fill="#163d41" font-size="20" font-weight="700">Reduce coercion</text>
-<text x="738" y="632" fill="#923e24" font-size="20" font-weight="400">What if control is the goal?</text>
-<rect x="40" y="718" width="1000" height="134" rx="16" fill="#f4dfc9"/>
-<text x="65" y="764" fill="#163d41" font-size="27" font-weight="700">Governance   /   A council of AI systems cross-checks decisions</text>
-<text x="65" y="814" fill="#923e24" font-size="24" font-weight="400">If they share an error, who hears appeals? Who can change the rules?</text>
-<rect x="40" y="884" width="1000" height="283" rx="16" fill="#163d41"/>
-<text x="66" y="932" fill="#fff" font-size="30" font-weight="700">Goal   /   Give people back their time</text>
-<text x="66" y="995" fill="#fff" font-size="24" font-weight="400">4 hours</text>
-<rect x="185" y="970" width="44" height="30" rx="16" fill="#ffb27c"/>
-<rect x="236" y="970" width="44" height="30" rx="16" fill="#ffb27c"/>
-<rect x="287" y="970" width="44" height="30" rx="16" fill="#ffb27c"/>
-<rect x="338" y="970" width="44" height="30" rx="16" fill="#ffb27c"/>
-<rect x="389" y="970" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="440" y="970" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="491" y="970" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="542" y="970" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="593" y="970" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="644" y="970" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="695" y="970" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="746" y="970" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="797" y="970" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="848" y="970" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="899" y="970" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="950" y="970" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<text x="66" y="1055" fill="#fff" font-size="24" font-weight="400">1 hour</text>
-<rect x="185" y="1030" width="44" height="30" rx="16" fill="#ffb27c"/>
-<rect x="236" y="1030" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="287" y="1030" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="338" y="1030" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="389" y="1030" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="440" y="1030" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="491" y="1030" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="542" y="1030" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="593" y="1030" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="644" y="1030" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="695" y="1030" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="746" y="1030" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="797" y="1030" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="848" y="1030" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="899" y="1030" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<rect x="950" y="1030" width="44" height="30" rx="16" fill="#8dd4c2"/>
-<text x="66" y="1110" fill="#fff" font-size="20" font-weight="400">One block per waking hour. Orange marks required work, green all other time.</text>
-<text x="66" y="1144" fill="#fff" font-size="20" font-weight="400">Hypothetical hours. What would you do with the rest of your day?</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 720" width="1080" height="720"><title>Five paths to equality</title><rect width="1080" height="720" fill="#f7f4eb"/><g font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle"><text x="540" y="65" font-size="42" font-weight="700" fill="#163d41">Three steps toward equality</text>
+<rect x="28" y="106" width="308" height="254" rx="18" fill="#123e40"/><text x="182" y="149" font-size="24" font-weight="700" fill="#f5bb84">01</text>
+<text x="182" y="206" font-size="34" font-weight="700" fill="white">Sexual needs</text>
+<text x="182" y="274" font-size="25" font-weight="400" fill="#e1f5eb">Virtual alternatives</text>
+<text x="182" y="320" font-size="25" font-weight="400" fill="#e1f5eb">Reduce coercion</text>
+<path d="M343 232h32m-13-12 13 12-13 12" fill="none" stroke="#a94824" stroke-width="5"/><rect x="386" y="106" width="308" height="254" rx="18" fill="#123e40"/><text x="540" y="149" font-size="24" font-weight="700" fill="#f5bb84">02</text>
+<text x="540" y="206" font-size="34" font-weight="700" fill="white">Reproduction</text>
+<text x="540" y="274" font-size="25" font-weight="400" fill="#e1f5eb">Share the burdens</text>
+<text x="540" y="320" font-size="25" font-weight="400" fill="#e1f5eb">of birth and care</text>
+<path d="M701 232h32m-13-12 13 12-13 12" fill="none" stroke="#a94824" stroke-width="5"/><rect x="744" y="106" width="308" height="254" rx="18" fill="#123e40"/><text x="898" y="149" font-size="24" font-weight="700" fill="#f5bb84">03</text>
+<text x="898" y="206" font-size="34" font-weight="700" fill="white">Inheritance</text>
+<text x="898" y="274" font-size="25" font-weight="400" fill="#e1f5eb">End private inheritance</text>
+<text x="898" y="320" font-size="25" font-weight="400" fill="#e1f5eb">Limit inherited privilege</text>
+<text x="540" y="424" font-size="31" font-weight="700" fill="#163d41">Supporting institutions</text>
+<rect x="28" y="455" width="504" height="134" rx="18" fill="#dae9de"/><text x="280" y="509" font-size="34" font-weight="700" fill="#163d41">Education</text>
+<text x="280" y="558" font-size="25" font-weight="400" fill="#163d41">Tailored roles, training and review</text>
+<rect x="548" y="455" width="504" height="134" rx="18" fill="#dae9de"/><text x="800" y="509" font-size="34" font-weight="700" fill="#163d41">Rule of law</text>
+<text x="800" y="558" font-size="25" font-weight="400" fill="#163d41">An AI council with mutual review</text>
+<rect x="28" y="617" width="1024" height="77" rx="18" fill="#f6dec5"/><text x="540" y="666" font-size="29" font-weight="700" fill="#763b23">Goal: less compulsory work, more time for a life of one’s own</text>
 </g></svg>
